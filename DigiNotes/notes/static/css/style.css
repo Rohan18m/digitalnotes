@@ -1,0 +1,395 @@
+/* style.css */
+
+/* Body and Background Styling */
+body {
+    background-image: url('/static/images/img.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Overlay for content */
+.overlay {
+    background-color: rgba(255, 255, 255, 0.85); /* Soft white overlay for readability */
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #f5f5dc; /* Light paper background */
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-links a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #5b8c5a; /* Greenish tone for hover effect */
+}
+
+/* Content Box Styling */
+.content-box {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    margin-top: 20px;
+}
+
+/* Buttons Styling */
+button {
+    padding: 10px 20px;
+    background-color: #5b8c5a;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #467746;
+}
+
+/* Input and Form Styling */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fffaf0;
+}
+
+/* Small Screen Responsiveness */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links a {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}
+
+/* Page Title */
+.page-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+/* Create New Note Button */
+.new-note-btn {
+    background-color: #2d8659;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+.new-note-btn:hover {
+    background-color: #24694a;
+}
+
+/* Notes Grid */
+.notes-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Note Card */
+.note-card {
+    background-color: #fdfdfd;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+.note-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Note Header */
+.note-header h4 {
+    margin: 0;
+    color: #333;
+}
+.note-header small {
+    color: #666;
+}
+
+/* Action Buttons */
+.note-actions {
+    margin-top: 15px;
+}
+.note-actions .btn {
+    padding: 5px 12px;
+    font-size: 0.9rem;
+    margin-right: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn-edit {
+    background-color: #2980b9;
+    color: white;
+}
+.btn-edit:hover {
+    background-color: #1c5985;
+}
+
+.btn-delete {
+    background-color: #c0392b;
+    color: white;
+}
+.btn-delete:hover {
+    background-color: #922b21;
+}
+
+/* === Cancel Button Styling === */
+.btn-cancel {
+    background-color: #7f8c8d;
+    color: white;
+    padding: 5px 10px 10px 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cancel:hover {
+    background-color: #636e72;
+}
+
+/* === Home Page Styling === */
+.home-container {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.welcome-image {
+    width: 220px;
+    height: auto;
+    margin-bottom: 1.5rem;
+}
+
+.welcome-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.highlight {
+    color: #2d8659;
+}
+
+.welcome-text {
+    font-size: 1.2rem;
+    margin: 1rem 0 2rem;
+    color: #34495e;
+}
+
+.home-buttons a {
+    margin: 0 10px;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-home-login {
+    background-color: #2980b9;
+    color: white;
+}
+.btn-home-login:hover {
+    background-color: #1f5a87;
+}
+
+.btn-home-signup {
+    background-color: #27ae60;
+    color: white;
+}
+.btn-home-signup:hover {
+    background-color: #1e8449;
+}
+
+/* === Login Page Styling === */
+.login-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.login-form-container {
+    max-width: 500px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    flex: 1;
+}
+
+.login-welcome-image {
+    width: 350px;
+    height: auto;
+    flex: 1;
+}
+
+.login-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.highlight {
+    color: #2d8659;
+}
+
+.login-subtext {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    color: #34495e;
+}
+
+.login-form {
+    text-align: left;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.login-footer {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+/* === Signup Page Styling === */
+.signup-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.signup-form-container {
+    flex: 1 1 300px;
+    max-width: 500px;
+    padding: 1rem;
+}
+
+.signup-image-container {
+    flex: 1 1 300px;
+    max-width: 500px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.signup-welcome-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.signup-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.highlight {
+    color: #2d8659;
+}
+
+.signup-subtext {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    color: #34495e;
+}
+
+.signup-form {
+    text-align: left;
+}
+
+.signup-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.signup-form button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.signup-footer {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+

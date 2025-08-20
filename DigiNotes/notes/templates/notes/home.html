@@ -1,0 +1,31 @@
+{% extends 'notes/base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="home-container text-center">
+    <img src="{% static 'images/welcome-cartoon.png' %}" alt="Welcome Cartoon" class="welcome-image">
+
+    {% if user.is_authenticated %}
+        <h1 class="welcome-title">Welcome back, <span class="highlight">{{ user.username }}</span>! 👋</h1>
+        <p class="welcome-text">
+            Your friendly and secure personal note-taking space.<br>
+            Glad to see you again!
+        </p>
+
+        <div class="home-buttons">
+            <a href="{% url 'logout' %}" class="btn-home-logout">🚪 Log Out</a>
+        </div>
+    {% else %}
+        <h1 class="welcome-title">Welcome to <span class="highlight">DigiNotes</span>! 📝</h1>
+        <p class="welcome-text">
+            Your friendly and secure personal note-taking space.<br>
+            <strong>Log in</strong> or <strong>Sign up</strong> to get started!
+        </p>
+
+        <div class="home-buttons">
+            <a href="{% url 'login' %}" class="btn-home-login">🔐 Log In</a>
+            <a href="{% url 'signup' %}" class="btn-home-signup">🆕 Sign Up</a>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}

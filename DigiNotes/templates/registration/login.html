@@ -1,0 +1,22 @@
+{% extends 'notes/base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="login-wrapper">
+    <div class="login-form-container">
+        <h2 class="login-title">Welcome Back to <span class="highlight">DigiNotes</span>! 👋</h2>
+        <p class="login-subtext">Please enter your credentials to access your notes.</p>
+
+        <form method="post" class="login-form">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button class="btn btn-primary" type="submit">🔐 Login</button>
+        </form>
+
+        <p class="login-footer">Don't have an account? <a href="{% url 'signup' %}">Sign up here</a></p>
+    </div>
+    <div class="login-image-container">
+        <img src="{% static 'images/login-welcome.png' %}" alt="Welcome Illustration" class="login-welcome-image">
+    </div>
+</div>
+{% endblock %}

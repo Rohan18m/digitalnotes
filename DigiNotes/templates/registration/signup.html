@@ -1,0 +1,22 @@
+{% extends 'notes/base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="signup-wrapper">
+    <div class="signup-form-container">
+        <h2 class="signup-title">Join <span class="highlight">DigiNotes</span> Today! 🎉</h2>
+        <p class="signup-subtext">Create your account to start taking notes effortlessly.</p>
+
+        <form method="post" class="signup-form">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button class="btn btn-success" type="submit">📝 Sign Up</button>
+        </form>
+
+        <p class="signup-footer">Already have an account? <a href="{% url 'login' %}">Log in here</a></p>
+    </div>
+    <div class="signup-image-container">
+        <img src="{% static 'images/signup-welcome.png' %}" alt="Welcome Illustration" class="signup-welcome-image">
+    </div>
+</div>
+{% endblock %}
